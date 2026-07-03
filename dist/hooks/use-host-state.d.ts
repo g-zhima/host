@@ -1,0 +1,21 @@
+import { AppState, Group } from '../types.js';
+export declare function useHostState(): {
+    state: AppState;
+    selectedGroup: Group | null;
+    selectGroup: (id: string) => void;
+    toggleGroup: (id: string) => void;
+    startCreateGroup: () => void;
+    confirmCreateGroup: () => void;
+    cancelCreateGroup: () => void;
+    deleteGroup: (id: string) => void;
+    startRenameGroup: () => void;
+    confirmRenameGroup: () => void;
+    cancelRenameGroup: () => void;
+    startBulkInput: () => void;
+    updateBulkInput: (value: string) => void;
+    confirmBulkInput: () => void;
+    cancelBulkInput: () => void;
+    save: () => void;
+    toggleSidebarFocus: () => void;
+    setState: import("react").Dispatch<import("react").SetStateAction<AppState>>;
+};

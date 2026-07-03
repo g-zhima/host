@@ -1,0 +1,12 @@
+import { Group } from '../types.js';
+export declare let idCounter: number;
+export declare function genId(): string;
+export declare function parseHosts(content: string): Group[];
+export declare function combineDefaultGroups(groups: Group[]): Group[];
+export declare function serializeGroups(groups: Group[]): string;
+export declare function readHostsFile(): string;
+export declare function writeHostsFile(content: string): void;
+export declare function readGroups(): Group[];
+export declare function saveGroups(groups: Group[]): void;
+export declare function readBackup(): Group[] | null;
+export declare function writeBackup(groups: Group[]): void;
